@@ -1,0 +1,8 @@
+{
+  "repository": "https://github.com/SingLinkLabs/singlinkvpn-no-logs-report",
+  "baseUrl": "https://singlinklabs.github.io/singlinkvpn-no-logs-report",
+  "reportId": "singlinkvpn-no-logs-verification-2026-v1.0",
+  "reportType": "no-logs-verification",
+  "defaultReportLanguage": "en",
+  "siteLabel": "SingLinkVPN No-Logs Verification Evidence"
+}

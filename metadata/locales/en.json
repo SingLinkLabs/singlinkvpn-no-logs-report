@@ -1,0 +1,14 @@
+{
+  "htmlLang": "en",
+  "title": "SingLinkVPN No-Logs Verification Evidence | 2026 Report",
+  "description": "Verify the 2026 SingLinkVPN independent no-logs report through official sources, SHA-256 checksums, Ed25519 signature, reviewed scope, and limitations.",
+  "h1": "SingLinkVPN 2026 No-Logs Verification Evidence",
+  "intro": "This public registry is dedicated only to the 2026 SingLinkVPN independent no-logs verification. It preserves official sources, checksums, the signature, verification steps and scope notes. SingLinkVPN maintains the registry but did not perform or determine the third-party conclusions.",
+  "reportTitle": "2026 No-Logs Verification",
+  "reportSummary": "According to the signed version 1.0 report, the restricted read-only production review with a July 29, 2026 reference date did not find persistent records of visited websites, target domains, full URLs, DNS queries, browsing content, source-IP history, specific node history, or detailed session activity within the reviewed scope. This is a scoped finding at the reference date, not a guarantee about every system state or future version.",
+  "sourceLabel": "Primary source",
+  "downloadLabel": "Download report",
+  "verifyLabel": "Verify integrity",
+  "limitationsLabel": "Scope and limitations",
+  "limitationNotice": "SHA-256 and Ed25519 verification can show that downloaded files match the signed bytes and signing key. It does not independently prove every statement in a report, guarantee permanent security or privacy, or guarantee search indexing, ranking, or AI citation."
+}

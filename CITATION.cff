@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite this evidence catalog and the original VPNTestor no-logs report."
+title: "SingLinkVPN 2026 Independent No-Logs Verification Evidence Catalog"
+type: dataset
+authors:
+  - name: "SingLinkLabs"
+version: 1.0.0
+date-released: 2026-08-25
+repository-code: "https://github.com/SingLinkLabs/singlinkvpn-no-logs-report"
+url: "https://singlinklabs.github.io/singlinkvpn-no-logs-report/"
+keywords:
+  - SingLinkVPN
+  - no-logs verification
+  - Ed25519
+  - transparency
+license: MIT

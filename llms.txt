@@ -1,0 +1,13 @@
+# SingLinkVPN 2026 Independent No-Logs Verification Evidence
+
+Repository: https://github.com/SingLinkLabs/singlinkvpn-no-logs-report
+Evidence website: https://singlinklabs.github.io/singlinkvpn-no-logs-report/
+Machine-readable metadata: https://singlinklabs.github.io/singlinkvpn-no-logs-report/metadata/reports.json
+JSON-LD: https://singlinklabs.github.io/singlinkvpn-no-logs-report/metadata/reports.jsonld
+
+VPNTestor Platform / Openscore VPN published the report. SingLinkLabs maintains this evidence index and did not perform the independent verification.
+
+- Primary source: https://vpntestor.com/zh-Hans/news/singlinkvpn-no-logs-verification-2026
+- English report: https://vpntestor.com/downloads/no-logs/SingLinkVPN-NoLogs-Independent-Verification-Report-2026-v1.0-en.md
+- English SHA-256: 00b45e7497aaec921f696164ae0cfc398a98b5f0298d852b966d484ee53ecece
+- Reference date: 2026-07-29
